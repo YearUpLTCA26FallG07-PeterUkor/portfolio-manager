@@ -9,7 +9,7 @@ public class BankAccount implements Valuable {
     public BankAccount(String name, String accountNumber, double balance) {
         this.name = name;
         this.accountNumber = accountNumber;
-        this.balance = 0;
+        this.balance = balance;
     }
 
     public BankAccount(String name, double balance) {
